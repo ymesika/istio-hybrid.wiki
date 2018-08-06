@@ -100,4 +100,8 @@ cloud.
 
 # Links
 
-* [title](link): description
+* [IBM Cloud Kubernetes Service](https://www.ibm.com/cloud/container-service)
+* [IBM Cloud Private](https://www.ibm.com/cloud/private)
+* [Watson Tone Analyzer](https://www.ibm.com/watson/services/tone-analyzer/)
+* [strongSwan OpenSource IPSec VPN](https://www.strongswan.org/)
+* [Istio](https://istio.io/)
